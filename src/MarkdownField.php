@@ -17,6 +17,9 @@ class MarkdownField extends acf_field
     /** @var \Fresh\ACFMarkdownField\Helpers $helpers */
     protected $helpers;
 
+    /** @var array $settings */
+    public $settings;
+
     /**
      *  This function will setup the field type data
      *
